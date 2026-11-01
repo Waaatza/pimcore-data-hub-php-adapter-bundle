@@ -1,0 +1,11 @@
+pimcore_data_hub:
+    supported_types:
+        php: "Watza\\DataHubPhpAdapterBundle\\PimcoreDataHubPhpAdapterBundle"
+
+pimcore_studio_backend:
+    open_api_scan_paths:
+        - '%pimcore_data_hub_php_adapter.bundle_path%/src'
+
+doctrine_migrations:
+    migrations_paths:
+        'Watza\DataHubPhpAdapterBundle\Migrations': '%pimcore_data_hub_php_adapter.bundle_path%/src/Migrations'

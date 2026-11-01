@@ -1,0 +1,57 @@
+{
+  "name": "watza/data-hub-php-adapter-bundle",
+  "type": "pimcore-bundle",
+  "license": "MIT",
+  "description": "Pimcore Data Hub adapter that runs PHP export code stored in Data Hub configurations, with API clients and object selection.",
+  "homepage": "https://github.com/Waaatza/pimcore-data-hub-php-adapter-bundle",
+  "keywords": [
+    "pimcore",
+    "pimcore-studio",
+    "data-hub",
+    "export",
+    "php",
+    "api-client"
+  ],
+  "authors": [
+    {
+      "name": "Henri Faust",
+      "email": "faust.henri@outlook.de"
+    }
+  ],
+  "require": {
+    "php": "^8.3",
+    "defuse/php-encryption": "^2.2",
+    "doctrine/dbal": "^4.0",
+    "dragonmantank/cron-expression": "^3.4",
+    "pimcore/data-hub": "^2.4 || ^2026.1",
+    "pimcore/pimcore": "^12.3 || ^2026.1",
+    "pimcore/studio-backend-bundle": "^2025.4 || ^2026.1",
+    "pimcore/studio-ui-bundle": "^2025.4 || ^2026.1",
+    "symfony/cache-contracts": "^3.0",
+    "symfony/http-client": "^6.4 || ^7.0 || ^8.0",
+    "symfony/http-foundation": "^6.4 || ^7.0 || ^8.0",
+    "symfony/lock": "^6.4 || ^7.0 || ^8.0",
+    "symfony/process": "^6.4 || ^7.0 || ^8.0",
+    "symfony/scheduler": "^6.4 || ^7.0 || ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Watza\\DataHubPhpAdapterBundle\\": "src/"
+    }
+  },
+  "extra": {
+    "pimcore": {
+      "compatible-php-versions": "^8.3",
+      "bundles": [
+        "Watza\\DataHubPhpAdapterBundle\\PimcoreDataHubPhpAdapterBundle"
+      ]
+    }
+  },
+  "scripts": {
+    "test": [
+      "@php tests/DataHubPhpAdapter/export.php",
+      "@php tests/DataHubPhpAdapter/clients.php",
+      "@php tests/DataHubPhpAdapter/runs.php"
+    ]
+  }
+}

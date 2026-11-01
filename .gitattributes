@@ -1,0 +1,6 @@
+/assets               export-ignore
+/.github              export-ignore
+/tests                export-ignore
+/temp                 export-ignore
+/docs                 export-ignore
+/*.md                 export-ignore

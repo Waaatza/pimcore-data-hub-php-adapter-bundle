@@ -1,0 +1,10 @@
+/vendor/
+/composer.lock
+/assets/node_modules/
+/assets/dist/
+/assets/@mf-types/
+/.idea/
+/.DS_Store
+/temp/
+# Build assets are generated in CI for tags/releases
+/public/build/

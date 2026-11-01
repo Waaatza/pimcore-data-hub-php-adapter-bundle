@@ -1,0 +1,10 @@
+data_hub_php_adapter:
+    resource: '../../src/Controller/Endpoint/'
+    type: attribute
+
+data_hub_php_adapter_studio:
+    resource: '../../src/Controller/Studio/'
+    type: attribute
+    prefix: '%pimcore_studio_backend.url_prefix%/bundle/data-hub-php-adapter'
+    options:
+        expose: true

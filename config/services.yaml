@@ -1,0 +1,39 @@
+parameters:
+    # Time limit of exports started from Studio or by a schedule (separate process, seconds)
+    data_hub_php_adapter.background_timeout: 3600
+    # Time limit of exports called through /datahub/php/{name} (the caller waits, seconds)
+    data_hub_php_adapter.http_timeout: 300
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    Watza\DataHubPhpAdapterBundle\:
+        resource: '../src/'
+        exclude:
+            - '../src/PimcoreDataHubPhpAdapterBundle.php'
+            - '../src/DependencyInjection/'
+            - '../src/Installer.php'
+            - '../src/Migrations/'
+            - '../src/Export/ExportContext.php'
+            - '../src/Export/ExportSettings.php'
+            - '../src/Export/ObjectSelection.php'
+            - '../src/Client/ApiClientConfig.php'
+            - '../src/Export/Writer/'
+            - '../src/Scheduler/Tick.php'
+            - '../src/Support/'
+
+    Watza\DataHubPhpAdapterBundle\Controller\:
+        resource: '../src/Controller/'
+        public: true
+        tags: ['controller.service_arguments']
+
+    Watza\DataHubPhpAdapterBundle\Installer:
+        public: true
+        arguments:
+            $bundle: "@=service('kernel').getBundle('PimcoreDataHubPhpAdapterBundle')"
+
+    Watza\DataHubPhpAdapterBundle\Webpack\WebpackEntryPointProvider:
+        tags: ['pimcore_studio_ui.webpack_entry_point_provider']
