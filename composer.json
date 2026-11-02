@@ -1,5 +1,6 @@
 {
   "name": "watza/data-hub-php-adapter-bundle",
+  "version": "0.1",
   "type": "pimcore-bundle",
   "license": "MIT",
   "description": "Pimcore Data Hub adapter that runs PHP export code stored in Data Hub configurations, with API clients and object selection.",
@@ -19,7 +20,7 @@
     }
   ],
   "require": {
-    "php": "^8.3",
+    "php": "^8.4",
     "defuse/php-encryption": "^2.2",
     "doctrine/dbal": "^4.0",
     "dragonmantank/cron-expression": "^3.4",
@@ -41,7 +42,7 @@
   },
   "extra": {
     "pimcore": {
-      "compatible-php-versions": "^8.3",
+      "compatible-php-versions": "^8.4",
       "bundles": [
         "Watza\\DataHubPhpAdapterBundle\\PimcoreDataHubPhpAdapterBundle"
       ]
