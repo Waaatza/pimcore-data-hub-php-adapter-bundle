@@ -10,7 +10,7 @@ use Symfony\Component\DependencyInjection\ContainerBuilder;
 /**
  * @internal
  */
-final class PimcoreDataHubPhpAdapterBundle extends AbstractPimcoreBundle
+final class WatzaDataHubPhpAdapterBundle extends AbstractPimcoreBundle
 {
     public const ADAPTER_TYPE = 'php';
 
