@@ -1,0 +1,24 @@
+{
+  "entrypoints": {
+    "main": {
+      "js": [
+        "/bundles/pimcoredatahubphpadapter/build/88b7a3ac-772d-415c-a26f-68c5623124f4/static/js/0.ccae55f75b.js",
+        "/bundles/pimcoredatahubphpadapter/build/88b7a3ac-772d-415c-a26f-68c5623124f4/static/js/main.d8206a4bb2.js"
+      ],
+      "css": []
+    },
+    "watza_data_hub_php_adapter_bundle": {
+      "js": [
+        "/bundles/pimcoredatahubphpadapter/build/88b7a3ac-772d-415c-a26f-68c5623124f4/static/js/async/__federation_expose_default_export.61a4de3eed.js",
+        "/bundles/pimcoredatahubphpadapter/build/88b7a3ac-772d-415c-a26f-68c5623124f4/static/js/remoteEntry.js"
+      ],
+      "css": []
+    },
+    "exposeRemote": {
+      "js": [
+        "/bundles/pimcoredatahubphpadapter/build/88b7a3ac-772d-415c-a26f-68c5623124f4/exposeRemote.js"
+      ],
+      "css": []
+    }
+  }
+}
