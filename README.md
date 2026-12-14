@@ -41,7 +41,7 @@ Access to the adapter requires the Data Hub permission `plugin_datahub_config` p
 | | Supported |
 | --- | --- |
 | Pimcore | Platform 2025.4 (Pimcore 12.3, Data Hub 2.4, Studio 2025.4) and 2026.x |
-| PHP | 8.3 – 8.5 (Data Hub 2.4 requires 8.3 or 8.4) |
+| PHP | 8.4 – 8.5 |
 | Symfony | 6.4, 7 |
 | Database | MySQL/MariaDB (run history and API clients are stored in two tables) |
 | Background worker | A Messenger consumer for `scheduler_data_hub_php_adapter` |
