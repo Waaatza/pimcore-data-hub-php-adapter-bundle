@@ -1,6 +1,5 @@
 {
   "name": "watza/data-hub-php-adapter-bundle",
-  "version": "0.1",
   "type": "pimcore-bundle",
   "license": "MIT",
   "description": "Pimcore Data Hub adapter that runs PHP export code stored in Data Hub configurations, with API clients and object selection.",
